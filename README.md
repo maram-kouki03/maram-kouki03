@@ -2,7 +2,7 @@
 <h3 align="center">ICT Engineering Student | Sup'Com </h3>
 <br />
 <div align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&loop=true&color=7AF79A&width=650&lines=%3Emaram@github:~$+echo+AI+ML&lines=%3Emaram@github:~$+echo+Software&lines=%3Emaram@github:~$+echo+Competitive+Programming&lines=%3Emaram@github:~$+echo+AI+ML+Software&v=1" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&loop=true&color=7AF79A&width=650&lines=%3Emaram@github:~$+echo+AI&lines=%3Emaram@github:~$+echo+Dev&lines=%3Emaram@github:~$+echo+Competitive+Programming&lines=%3Emaram@github:~$+echo+AI+ML+Software&v=1" />
 </div>
 
 ---
