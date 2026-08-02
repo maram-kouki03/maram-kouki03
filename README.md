@@ -9,8 +9,8 @@
 <br/>
 
 <!-- 👇 Replace the "#" links below with your real profiles/handles -->
-<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="[#](https://www.linkedin.com/in/maram-kouki-b51861244/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:maram.kouki@supcom.tn"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="#"><img src="https://img.shields.io/badge/Portfolio-7AF79A?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
 <img src="https://komarev.com/ghpvc/?username=maram-kouki03&label=Profile%20views&color=7AF79A&style=for-the-badge" alt="profile views"/>
 
