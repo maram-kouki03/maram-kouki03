@@ -4,7 +4,7 @@
 
 <br/>
 
-**ICT Engineering Student @ Sup'Com** · building at the intersection of **AI**, **software**, and **competitive programming**
+**ICT Engineering Student @ Sup'Com** · **AI Engineer @WiseVision** · building at the intersection of **AI** & **software**
 
 <br/>
 
@@ -12,7 +12,7 @@
 <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="#"><img src="https://img.shields.io/badge/Portfolio-7AF79A?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
-<img src="https://komarev.com/ghpvc/?username=mrmkoki347-eng&label=Profile%20views&color=7AF79A&style=for-the-badge" alt="profile views"/>
+<img src="https://komarev.com/ghpvc/?username=maram-kouki03&label=Profile%20views&color=7AF79A&style=for-the-badge" alt="profile views"/>
 
 </div>
 
@@ -101,16 +101,16 @@ fun_fact: I like problems that are slow, expensive, and high-risk to solve 😄
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mrmkoki347-eng&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7AF79A&icon_color=7AF79A&text_color=C9D1D9" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrmkoki347-eng&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AF79A&text_color=C9D1D9" alt="top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=maram-kouki03&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7AF79A&icon_color=7AF79A&text_color=C9D1D9" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maram-kouki03&layout=compact&hide_border=true&bg_color=0D1117&title_color=7AF79A&text_color=C9D1D9" alt="top languages" />
 
 <br/>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=mrmkoki347-eng&hide_border=true&background=0D1117&stroke=7AF79A&ring=7AF79A&fire=7AF79A&currStreakLabel=7AF79A&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="streak" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=maram-kouki03&hide_border=true&background=0D1117&stroke=7AF79A&ring=7AF79A&fire=7AF79A&currStreakLabel=7AF79A&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="streak" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=mrmkoki347-eng&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=maram-kouki03&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" />
 
 </div>
 
@@ -118,7 +118,7 @@ fun_fact: I like problems that are slow, expensive, and high-risk to solve 😄
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mrmkoki347-eng&bg_color=0D1117&color=7AF79A&line=7AF79A&point=FFFFFF&area=true&hide_border=true" alt="activity graph" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=maram-kouki03&bg_color=0D1117&color=7AF79A&line=7AF79A&point=FFFFFF&area=true&hide_border=true" alt="activity graph" width="95%"/>
 
 <br/><br/>
 
